@@ -1,0 +1,23 @@
+# Node / TypeScript
+node_modules/
+dist/
+*.log
+*.tsbuildinfo
+
+# Env / secrets
+.env
+**/.env
+**/.env.*
+
+# Editors/OS
+.DS_Store
+Thumbs.db
+
+# Vite / build caches
+.vite/
+vite.svg
+
+# Coverage
+coverage/
+
+
